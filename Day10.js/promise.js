@@ -9,7 +9,7 @@ let prom1 = new promise ((resolve, reject) => {
     }
     else{
        setTimeout(() => {
-        console.log("i am done nothing have write write now")
+        console.log("i am done nothing have write now")
         resolve("prince")
     }, 3000);
     }
